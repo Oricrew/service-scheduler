@@ -12,8 +12,8 @@
     },
     "pages": {
       "home": {
-        "title": "Agenda de serviços de campo com controle para supervisores",
-        "description": "Clientes solicitam visitas em qualquer dispositivo enquanto sua equipe confirma horários, atribui técnicos e organiza a agenda diária."
+        "title": "Site com orçamento e agendamento para serviço técnico",
+        "description": "Site pronto para empresas de manutenção e serviços de campo com cotação, reservas e confirmação por WhatsApp."
       },
       "book": {
         "title": "Solicitar uma visita técnica",
@@ -33,61 +33,212 @@
       }
     }
   },
+  "LanguageSwitcher": {
+    "ariaLabel": "Idioma"
+  },
   "Home": {
-    "brand": "Service Scheduler",
-    "eyebrow": "Service Scheduler",
-    "title": "Agende visitas técnicas sem perder o controle operacional.",
-    "description": "Uma página simples para clientes solicitarem horários enquanto supervisores confirmam visitas, atribuem técnicos e mantêm a agenda organizada.",
+    "brandWordmark": "ORICREW",
+    "logoAlt": "ORICREW",
+    "languageSwitcher": {
+      "ariaLabel": "Idioma"
+    },
     "nav": {
-      "login": "Acesso interno"
+      "ariaMain": "Principal",
+      "demo": "Demo",
+      "includes": "O que inclui",
+      "pricing": "Preços",
+      "requestDemo": "Solicitar demo",
+      "internalAccess": "Acesso interno"
     },
-    "cta": {
-      "book": "Solicitar horário",
-      "login": "Abrir painel"
-    },
-    "preview": {
-      "badge": "Solicitação pendente",
-      "title": "Inspeção de climatização",
-      "clientLabel": "Cliente",
-      "client": "Maria Gomez · Palermo",
-      "timeLabel": "Horário",
-      "time": "Ter 10:30",
-      "statusLabel": "Status",
-      "status": "A confirmar"
-    },
-    "benefits": {
-      "booking": {
-        "title": "Reservas sem contas",
-        "description": "O cliente solicita uma visita pelo celular e informa os dados necessários para preparar o serviço."
+    "hero": {
+      "eyebrow": "Serviço técnico e manutenção",
+      "titleLine1": "Seu site cotiza e agenda visitas técnicas.",
+      "titleLine2": "Sua equipe só sai para trabalhar.",
+      "description": "Site pronto para empresas de serviços com 3 ou mais técnicos. Climatização, refrigeração, elétrica, grupos geradores, UPS e manutenção predial.",
+      "primaryCta": "Solicitar demo",
+      "secondaryCta": "Ver demo ao vivo ({client}) →",
+      "proof": {
+        "duration": "Demo de 15 minutos",
+        "tailored": "Adaptada à sua operação"
       },
-      "approval": {
-        "title": "Confirmação do supervisor",
-        "description": "Cada solicitação fica pendente até a equipe revisar disponibilidade, duração e técnicos."
-      },
-      "mobile": {
-        "title": "Agenda pronta para campo",
-        "description": "Supervisores e técnicos trabalham com uma visão pensada para uso diário no celular."
+      "preview": {
+        "ariaLabel": "Visual ilustrativo de uma solicitação no seu painel",
+        "chromeLabel": "Painel da sua empresa",
+        "companyLabel": "Sua empresa",
+        "status": "Nova solicitação",
+        "visitTitle": "Visita técnica #024",
+        "serviceTitle": "Manutenção de ar-condicionado split",
+        "serviceSubtitle": "Climatização · 2 equipos",
+        "locationLabel": "Localização",
+        "locationValue": "Caballito, Buenos Aires",
+        "slotLabel": "Horário solicitado",
+        "slotValue": "Terça · 09h às 12h",
+        "quoteLabel": "Cotação estimada",
+        "quoteValue": "ARS 320.000",
+        "detailAction": "Ver detalhes",
+        "assignAction": "Atribuir técnico"
       }
     },
-    "workflow": {
-      "eyebrow": "Como funciona",
-      "request": {
-        "title": "O cliente solicita",
-        "description": "Escolhe serviço, data, horário de 30 minutos e compartilha endereço, equipamento e problema."
+    "caseStudy": {
+      "eyebrow": "Caso real em produção",
+      "title": "Como a {client} trabalha com o próprio site",
+      "cta": "Testar demo da {client} →",
+      "benefits": {
+        "instantPricing": {
+          "title": "Preços estimados na hora",
+          "description": "O cliente vê o valor inicial do serviço."
+        },
+        "mobileFlow": {
+          "title": "Um fluxo simples pelo celular",
+          "description": "Seis passos para cotar e escolher um horário."
+        },
+        "completeOrders": {
+          "title": "Pedidos completos para a equipe",
+          "description": "A equipe recebe todos os dados do serviço."
+        }
       },
-      "review": {
-        "title": "O supervisor revisa",
-        "description": "Valida a solicitação, ajusta a duração e atribui um ou mais técnicos disponíveis."
-      },
-      "visit": {
-        "title": "A visita é agendada",
-        "description": "O cliente recebe um link seguro e a equipe vê o serviço confirmado na agenda."
+      "preview": {
+        "urlLabel": "oricrew.com/refrigo",
+        "logoAlt": "Logo da {client}",
+        "illustrativeLabel": "Visual ilustrativo",
+        "progress": "Passo 6 de 6 · Revisão",
+        "reviewTitle": "Revise sua solicitação",
+        "steps": {
+          "service": "Serviço",
+          "access": "Imóvel e acesso",
+          "quote": "Cotação e horário",
+          "schedule": "Dia e horário",
+          "details": "Seus dados",
+          "review": "Revisão"
+        },
+        "rows": {
+          "service": {
+            "label": "Serviço",
+            "value": "Limpeza"
+          },
+          "equipment": {
+            "label": "Equipamento",
+            "value": "Ar-condicionado split"
+          },
+          "zone": {
+            "label": "Zona",
+            "value": "Caballito, Buenos Aires"
+          },
+          "slot": {
+            "label": "Horário",
+            "value": "Terça · Manhã"
+          }
+        },
+        "quoteLabel": "Cotação estimada",
+        "quoteValue": "ARS 160.000",
+        "whatsappAction": "Enviar confirmação por WhatsApp"
       }
     },
-    "final": {
-      "title": "Pronto para começar com reservas reais.",
-      "description": "Primeiro, uma experiência pública clara. Depois, os fluxos de reserva, aprovação e agenda interna se conectam a esta base.",
-      "cta": "Solicitar visita"
+    "includes": {
+      "eyebrow": "O que inclui",
+      "title": "Tudo pronto para sua operação",
+      "description": "Adaptamos o site aos seus serviços, preços e forma de trabalhar.",
+      "tradesLabel": "Segmentos",
+      "features": {
+        "quoting": {
+          "title": "Cotador sob medida",
+          "description": "Cote automaticamente com seus próprios preços."
+        },
+        "booking": {
+          "title": "Reserva sem criar conta",
+          "description": "Seus clientes reservam dia e hora pelo celular."
+        },
+        "supervision": {
+          "title": "Gestão organizada para supervisores",
+          "description": "Confirme horários e atribua seus técnicos."
+        },
+        "branding": {
+          "title": "Sua marca e domínio",
+          "description": "Publique com sua identidade em todas as telas."
+        }
+      },
+      "trades": {
+        "hvac": "Climatização / HVAC",
+        "commercialRefrigeration": "Refrigeração comercial",
+        "electrical": "Elétrica",
+        "generators": "Grupos geradores",
+        "upsCriticalPower": "UPS e energia crítica",
+        "facilityMaintenance": "Manutenção predial"
+      }
+    },
+    "pricing": {
+      "eyebrow": "Preços em pesos argentinos",
+      "title": "Preço claro, sem surpresas",
+      "description": "O valor final depende da quantidade de serviços e das suas regras de cotação.",
+      "planName": "Site pronto para uso",
+      "planBadge": "Plano inicial · ARS",
+      "fromLabel": "A partir de",
+      "implementationAmount": "ARS 500.000",
+      "implementationNote": "pagamento único de implementação",
+      "monthlyAmount": "+ ARS 55.000",
+      "monthlySuffix": "/ mês",
+      "monthlyNote": "hospedagem, SSL, suporte e manutenção",
+      "termsTitle": "Pagamento e contratação",
+      "terms": {
+        "paymentMethods": "Transferência bancária (CBU/alias) ou link do Mercado Pago",
+        "splitPayment": "50% ao iniciar, 50% ao publicar",
+        "noCheckout": "Sem checkout automático: primeiro validamos seu fluxo em uma demo de 15 min."
+      },
+      "primaryCta": "Solicitar demo",
+      "whatsappCta": "ou escreva no WhatsApp"
+    },
+    "contact": {
+      "eyebrow": "Vamos falar da sua empresa",
+      "title": "Veja como funcionaria no seu negócio",
+      "description": "Revisamos sua operação e enviamos uma proposta sob medida. Sem compromisso e sem pagamento automático.",
+      "whatsappLabel": "WhatsApp · {number}",
+      "location": "CABA e GBA · Buenos Aires, Argentina",
+      "hours": "Seg a Sex · 9h às 18h"
+    },
+    "form": {
+      "title": "Solicite sua demo",
+      "durationBadge": "15 minutos",
+      "fields": {
+        "name": "Nome completo",
+        "company": "Empresa",
+        "vertical": "Segmento",
+        "contact": "Email ou telefone"
+      },
+      "placeholders": {
+        "name": "Martin Perez",
+        "company": "Sua empresa",
+        "vertical": "Selecione seu segmento",
+        "contact": "Email ou telefone de contato"
+      },
+      "verticals": {
+        "hvac": "Climatização / HVAC",
+        "commercialRefrigeration": "Refrigeração comercial",
+        "electrical": "Elétrica",
+        "generators": "Grupos geradores",
+        "upsCriticalPower": "UPS e energia crítica",
+        "facilityMaintenance": "Manutenção predial",
+        "other": "Outro"
+      },
+      "submit": "Solicitar demo",
+      "submitting": "Enviando…",
+      "whatsappFallback": "Escreva no WhatsApp",
+      "success": {
+        "sent": "Recebemos sua solicitação. Entraremos em contato em breve para agendar a demo.",
+        "fallback": "Recebemos sua solicitação. Se não receber confirmação por email, escreva no WhatsApp."
+      },
+      "errors": {
+        "missing": "Preencha todos os campos para solicitar a demo.",
+        "invalidContact": "Informe um email ou telefone de contato válido.",
+        "invalidVertical": "Selecione um segmento da lista.",
+        "delivery": "Não foi possível enviar a solicitação por email."
+      }
+    },
+    "footer": {
+      "location": "CABA e GBA, Buenos Aires, Argentina",
+      "copyright": "© {year} ORICREW"
+    },
+    "whatsapp": {
+      "prefillMessage": "Olá, quero solicitar uma demo da ORICREW para minha empresa"
     }
   },
   "DashboardShell": {

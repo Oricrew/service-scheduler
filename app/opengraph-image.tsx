@@ -24,7 +24,7 @@ export default async function OpenGraphImage() {
   const markSrc = `data:image/png;base64,${markBuffer.toString("base64")}`;
 
   const siteName = enMessages.Seo.siteName;
-  const tagline = enMessages.Home.title;
+  const tagline = enMessages.Seo.pages.home.title;
 
   return new ImageResponse(
     <div

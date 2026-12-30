@@ -12,8 +12,8 @@
     },
     "pages": {
       "home": {
-        "title": "Field service scheduling that keeps supervisors in control",
-        "description": "Let clients request visits from any device while your team confirms times, assigns technicians, and runs a clear daily agenda."
+        "title": "Quote and booking website for field service teams",
+        "description": "Turnkey website for maintenance and field-service companies with quoting, booking, and WhatsApp confirmation."
       },
       "book": {
         "title": "Request a service visit",
@@ -33,61 +33,212 @@
       }
     }
   },
+  "LanguageSwitcher": {
+    "ariaLabel": "Language"
+  },
   "Home": {
-    "brand": "Service Scheduler",
-    "eyebrow": "Service Scheduler",
-    "title": "Schedule field visits without losing operational control.",
-    "description": "A simple page for clients to request appointments while supervisors confirm times, assign technicians, and keep the agenda organized.",
+    "brandWordmark": "ORICREW",
+    "logoAlt": "ORICREW",
+    "languageSwitcher": {
+      "ariaLabel": "Language"
+    },
     "nav": {
-      "login": "Internal access"
+      "ariaMain": "Main",
+      "demo": "Demo",
+      "includes": "What’s included",
+      "pricing": "Pricing",
+      "requestDemo": "Request demo",
+      "internalAccess": "Internal access"
     },
-    "cta": {
-      "book": "Request appointment",
-      "login": "Open dashboard"
-    },
-    "preview": {
-      "badge": "Pending request",
-      "title": "HVAC inspection",
-      "clientLabel": "Client",
-      "client": "Maria Gomez · Palermo",
-      "timeLabel": "Time",
-      "time": "Tue 10:30",
-      "statusLabel": "Status",
-      "status": "To confirm"
-    },
-    "benefits": {
-      "booking": {
-        "title": "Bookings without accounts",
-        "description": "Clients request a visit from mobile and share the details needed to prepare the job."
+    "hero": {
+      "eyebrow": "Field service & maintenance",
+      "titleLine1": "Your website quotes and schedules technical visits.",
+      "titleLine2": "Your team just goes out to work.",
+      "description": "Turnkey website for service companies with 3 or more technicians. HVAC, refrigeration, electrical, generators, UPS, and facility maintenance.",
+      "primaryCta": "Request demo",
+      "secondaryCta": "See live demo ({client}) →",
+      "proof": {
+        "duration": "15-minute demo",
+        "tailored": "Tailored to your operation"
       },
-      "approval": {
-        "title": "Supervisor confirmation",
-        "description": "Every request stays pending until the team reviews availability, duration, and technicians."
-      },
-      "mobile": {
-        "title": "Field-ready agenda",
-        "description": "Supervisors and technicians can work from a view designed for daily mobile use."
+      "preview": {
+        "ariaLabel": "Illustrative preview of a request in your dashboard",
+        "chromeLabel": "Your company dashboard",
+        "companyLabel": "Your company",
+        "status": "New request",
+        "visitTitle": "Technical visit #024",
+        "serviceTitle": "Split AC maintenance",
+        "serviceSubtitle": "HVAC · 2 units",
+        "locationLabel": "Location",
+        "locationValue": "Caballito, Buenos Aires",
+        "slotLabel": "Requested slot",
+        "slotValue": "Tuesday · 9:00 to 12:00",
+        "quoteLabel": "Estimated quote",
+        "quoteValue": "ARS 320,000",
+        "detailAction": "View details",
+        "assignAction": "Assign technician"
       }
     },
-    "workflow": {
-      "eyebrow": "How it works",
-      "request": {
-        "title": "The client requests",
-        "description": "They choose a service, date, 30-minute time slot, and share address, equipment, and problem details."
+    "caseStudy": {
+      "eyebrow": "Live production case",
+      "title": "How {client} runs on its own website",
+      "cta": "Try the {client} demo →",
+      "benefits": {
+        "instantPricing": {
+          "title": "Instant estimated pricing",
+          "description": "Clients see an initial service value right away."
+        },
+        "mobileFlow": {
+          "title": "A simple mobile flow",
+          "description": "Six steps to quote and pick a time slot."
+        },
+        "completeOrders": {
+          "title": "Complete job details for the team",
+          "description": "Your team receives every detail needed for the job."
+        }
       },
-      "review": {
-        "title": "The supervisor reviews",
-        "description": "They validate the request, adjust duration, and assign one or more available technicians."
-      },
-      "visit": {
-        "title": "The visit is scheduled",
-        "description": "The client receives a secure link and the team sees the confirmed job in the agenda."
+      "preview": {
+        "urlLabel": "oricrew.com/refrigo",
+        "logoAlt": "{client} logo",
+        "illustrativeLabel": "Illustrative view",
+        "progress": "Step 6 of 6 · Review",
+        "reviewTitle": "Review your request",
+        "steps": {
+          "service": "Service",
+          "access": "Home & access",
+          "quote": "Quote & slot",
+          "schedule": "Day & time",
+          "details": "Your details",
+          "review": "Review"
+        },
+        "rows": {
+          "service": {
+            "label": "Service",
+            "value": "Cleaning"
+          },
+          "equipment": {
+            "label": "Equipment",
+            "value": "Split air conditioner"
+          },
+          "zone": {
+            "label": "Area",
+            "value": "Caballito, Buenos Aires"
+          },
+          "slot": {
+            "label": "Slot",
+            "value": "Tuesday · Morning"
+          }
+        },
+        "quoteLabel": "Estimated quote",
+        "quoteValue": "ARS 160,000",
+        "whatsappAction": "Send confirmation via WhatsApp"
       }
     },
-    "final": {
-      "title": "Ready to start with real booking requests.",
-      "description": "First, a clear public experience. Next, booking, approval, and internal scheduling flows can connect on this foundation.",
-      "cta": "Request a visit"
+    "includes": {
+      "eyebrow": "What’s included",
+      "title": "Everything ready for your operation",
+      "description": "We adapt the site to your services, pricing, and how your team works.",
+      "tradesLabel": "Verticals",
+      "features": {
+        "quoting": {
+          "title": "Custom quoting",
+          "description": "Quote automatically with your own prices."
+        },
+        "booking": {
+          "title": "Booking without accounts",
+          "description": "Clients pick day and time from mobile."
+        },
+        "supervision": {
+          "title": "Supervisor-ready management",
+          "description": "Confirm times and assign your technicians."
+        },
+        "branding": {
+          "title": "Your brand and domain",
+          "description": "Publish with your identity on every screen."
+        }
+      },
+      "trades": {
+        "hvac": "HVAC / climate control",
+        "commercialRefrigeration": "Commercial refrigeration",
+        "electrical": "Electrical",
+        "generators": "Generator sets",
+        "upsCriticalPower": "UPS & critical power",
+        "facilityMaintenance": "Facility maintenance"
+      }
+    },
+    "pricing": {
+      "eyebrow": "Pricing in Argentine pesos",
+      "title": "Clear pricing, no surprises",
+      "description": "Final pricing depends on how many services you offer and your quoting rules.",
+      "planName": "Turnkey website",
+      "planBadge": "Starter plan · ARS",
+      "fromLabel": "From",
+      "implementationAmount": "ARS 500,000",
+      "implementationNote": "one-time implementation fee",
+      "monthlyAmount": "+ ARS 55,000",
+      "monthlySuffix": "/ month",
+      "monthlyNote": "hosting, SSL, support, and maintenance",
+      "termsTitle": "Payment and onboarding",
+      "terms": {
+        "paymentMethods": "Bank transfer (CBU/alias) or Mercado Pago link",
+        "splitPayment": "50% at kickoff, 50% at launch",
+        "noCheckout": "No automatic checkout: we validate your flow in a 15-minute demo first."
+      },
+      "primaryCta": "Request demo",
+      "whatsappCta": "or message us on WhatsApp"
+    },
+    "contact": {
+      "eyebrow": "Let’s talk about your company",
+      "title": "See how it would work in your business",
+      "description": "We review how you operate and send a tailored proposal. No commitment and no automatic payment.",
+      "whatsappLabel": "WhatsApp · {number}",
+      "location": "CABA & GBA · Buenos Aires, Argentina",
+      "hours": "Mon to Fri · 9:00 to 18:00"
+    },
+    "form": {
+      "title": "Request your demo",
+      "durationBadge": "15 minutes",
+      "fields": {
+        "name": "Full name",
+        "company": "Company",
+        "vertical": "Industry",
+        "contact": "Email or phone"
+      },
+      "placeholders": {
+        "name": "Martin Perez",
+        "company": "Your company",
+        "vertical": "Select your industry",
+        "contact": "Contact email or phone"
+      },
+      "verticals": {
+        "hvac": "HVAC / climate control",
+        "commercialRefrigeration": "Commercial refrigeration",
+        "electrical": "Electrical",
+        "generators": "Generator sets",
+        "upsCriticalPower": "UPS & critical power",
+        "facilityMaintenance": "Facility maintenance",
+        "other": "Other"
+      },
+      "submit": "Request demo",
+      "submitting": "Sending…",
+      "whatsappFallback": "Message us on WhatsApp",
+      "success": {
+        "sent": "We received your request. We’ll contact you soon to schedule the demo.",
+        "fallback": "We received your request. If you don’t get email confirmation, message us on WhatsApp."
+      },
+      "errors": {
+        "missing": "Fill in every field to request the demo.",
+        "invalidContact": "Enter a valid contact email or phone number.",
+        "invalidVertical": "Select an industry from the list.",
+        "delivery": "We couldn’t send the request by email."
+      }
+    },
+    "footer": {
+      "location": "CABA & GBA, Buenos Aires, Argentina",
+      "copyright": "© {year} ORICREW"
+    },
+    "whatsapp": {
+      "prefillMessage": "Hi, I'd like to request an ORICREW demo for my company"
     }
   },
   "DashboardShell": {

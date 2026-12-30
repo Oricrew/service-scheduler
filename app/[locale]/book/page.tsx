@@ -43,6 +43,7 @@ export default async function BookPage({
   const { locale } = await params;
   const currentLocale = locale as Locale;
   const t = await getTranslations({ locale, namespace: "Book" });
+  const tl = await getTranslations({ locale, namespace: "LanguageSwitcher" });
   const aiEnabled = isAiConfigured();
   const createAppointmentRequestWithLocale = createAppointmentRequest.bind(
     null,
@@ -125,7 +126,10 @@ export default async function BookPage({
         >
           {t("brand")}
         </Link>
-        <LanguageSwitcher currentLocale={currentLocale} />
+        <LanguageSwitcher
+          ariaLabel={tl("ariaLabel")}
+          currentLocale={currentLocale}
+        />
       </header>
 
       <section className="mx-auto w-full max-w-4xl px-5 pb-16 pt-8 sm:px-8 sm:pt-12">
