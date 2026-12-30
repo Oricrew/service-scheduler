@@ -486,6 +486,15 @@
       "cta": "Volver al inicio"
     }
   },
+  "B2bDemoRequestEmail": {
+    "subject": "Solicitud de demo ORICREW — {company}",
+    "heading": "Nueva solicitud de demo B2B",
+    "name": "Nombre",
+    "company": "Empresa",
+    "vertical": "Rubro",
+    "contact": "Contacto",
+    "locale": "Idioma"
+  },
   "AppointmentRequestEmail": {
     "subject": "Recibimos tu solicitud de turno",
     "greeting": "Hola {name},",

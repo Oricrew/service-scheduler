@@ -1,12 +1,6 @@
-export const demoVerticalIds = [
-  "hvac",
-  "commercialRefrigeration",
-  "electrical",
-  "generators",
-  "upsCriticalPower",
-  "facilityMaintenance",
-  "other",
-] as const;
+import { landingTradeIds } from "@/lib/landing/constants";
+
+export const demoVerticalIds = [...landingTradeIds, "other"] as const;
 
 export type DemoVerticalId = (typeof demoVerticalIds)[number];
 

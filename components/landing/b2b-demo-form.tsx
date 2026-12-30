@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { useTranslations } from "next-intl";
 
 import {
@@ -39,6 +39,7 @@ function getStatusMessage(
 
 export function B2bDemoForm({ locale, whatsappUrl }: B2bDemoFormProps) {
   const t = useTranslations("Home.form");
+  const [vertical, setVertical] = useState("");
   const [state, formAction, isPending] = useActionState(
     submitB2bDemoRequest,
     initialState,
@@ -90,10 +91,14 @@ export function B2bDemoForm({ locale, whatsappUrl }: B2bDemoFormProps) {
             {t("fields.vertical")}
           </span>
           <select
-            className="h-11 rounded-landing border border-border bg-surface-elevated px-3 text-sm text-muted outline-none focus:border-brand-cobalt focus:ring-2 focus:ring-brand-cobalt/20"
-            defaultValue=""
+            className={[
+              "h-11 rounded-landing border border-border bg-surface-elevated px-3 text-sm outline-none focus:border-brand-cobalt focus:ring-2 focus:ring-brand-cobalt/20",
+              vertical ? "text-foreground" : "text-muted",
+            ].join(" ")}
             name="vertical"
+            onChange={(event) => setVertical(event.target.value)}
             required
+            value={vertical}
           >
             <option disabled value="">
               {t("placeholders.vertical")}

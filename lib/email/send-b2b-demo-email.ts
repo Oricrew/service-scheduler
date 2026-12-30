@@ -1,3 +1,4 @@
+import { getTranslations } from "next-intl/server";
 import { Resend } from "resend";
 
 import type { DemoVerticalId } from "@/lib/landing/verticals";
@@ -15,6 +16,10 @@ export type B2bDemoEmailPayload = {
 };
 
 export type B2bDemoEmailResult = "sent" | "skipped" | "failed";
+
+export function sanitizeCompanyForEmailSubject(company: string): string {
+  return company.replace(/[\r\n]+/g, " ").trim();
+}
 
 export async function sendB2bDemoRequestEmail(
   payload: B2bDemoEmailPayload,
@@ -44,27 +49,32 @@ export async function sendB2bDemoRequestEmail(
     return "skipped";
   }
 
-  const subject = `ORICREW demo request — ${payload.company}`;
+  const t = await getTranslations({
+    locale: payload.locale,
+    namespace: "B2bDemoRequestEmail",
+  });
+  const safeCompany = sanitizeCompanyForEmailSubject(payload.company);
+  const subject = t("subject", { company: safeCompany });
   const text = [
-    "New B2B demo request",
+    t("heading"),
     "",
-    `Name: ${payload.name}`,
-    `Company: ${payload.company}`,
-    `Vertical: ${payload.verticalLabel} (${payload.verticalId})`,
-    `Contact: ${payload.contact}`,
-    `Locale: ${payload.locale}`,
+    `${t("name")}: ${payload.name}`,
+    `${t("company")}: ${payload.company}`,
+    `${t("vertical")}: ${payload.verticalLabel} (${payload.verticalId})`,
+    `${t("contact")}: ${payload.contact}`,
+    `${t("locale")}: ${payload.locale}`,
   ].join("\n");
 
-  const html = `
-    <h1>ORICREW B2B demo request</h1>
-    <ul>
-      <li><strong>Name:</strong> ${escapeHtml(payload.name)}</li>
-      <li><strong>Company:</strong> ${escapeHtml(payload.company)}</li>
-      <li><strong>Vertical:</strong> ${escapeHtml(payload.verticalLabel)} (${escapeHtml(payload.verticalId)})</li>
-      <li><strong>Contact:</strong> ${escapeHtml(payload.contact)}</li>
-      <li><strong>Locale:</strong> ${escapeHtml(payload.locale)}</li>
-    </ul>
-  `;
+  const html = [
+    `<h1>${escapeHtml(t("heading"))}</h1>`,
+    "<ul>",
+    `<li><strong>${escapeHtml(t("name"))}:</strong> ${escapeHtml(payload.name)}</li>`,
+    `<li><strong>${escapeHtml(t("company"))}:</strong> ${escapeHtml(payload.company)}</li>`,
+    `<li><strong>${escapeHtml(t("vertical"))}:</strong> ${escapeHtml(payload.verticalLabel)} (${escapeHtml(payload.verticalId)})</li>`,
+    `<li><strong>${escapeHtml(t("contact"))}:</strong> ${escapeHtml(payload.contact)}</li>`,
+    `<li><strong>${escapeHtml(t("locale"))}:</strong> ${escapeHtml(payload.locale)}</li>`,
+    "</ul>",
+  ].join("");
 
   try {
     const resend = new Resend(config.apiKey);
