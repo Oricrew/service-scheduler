@@ -30,6 +30,7 @@ export default async function LoginPage({
   const currentLocale = locale as Locale;
   const { error } = await searchParams;
   const t = await getTranslations({ locale, namespace: "Login" });
+  const tl = await getTranslations({ locale, namespace: "LanguageSwitcher" });
   const signInWithLocale = signIn.bind(null, currentLocale);
   const errorKey = errorKeys.includes(error as (typeof errorKeys)[number])
     ? (error as (typeof errorKeys)[number])
@@ -46,7 +47,10 @@ export default async function LoginPage({
           >
             {t("brand")}
           </Link>
-          <LanguageSwitcher currentLocale={currentLocale} />
+          <LanguageSwitcher
+            ariaLabel={tl("ariaLabel")}
+            currentLocale={currentLocale}
+          />
         </div>
         <p className="mt-8 text-sm font-black uppercase tracking-[0.22em] text-sky-700">
           {t("eyebrow")}

@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 
-import { seoContactEmail, seoOgImagePath } from "@/lib/seo/site";
+import { getSeoContactEmail, seoOgImagePath } from "@/lib/seo/site";
 import { absoluteUrl, getSiteUrl } from "@/lib/seo/urls";
 
 type JsonLdGraph = Record<string, unknown>;
@@ -24,13 +24,15 @@ export async function getHomeJsonLd(locale: string) {
   const organizationUrl = getSiteUrl().origin;
   const logoUrl = absoluteUrl(seoOgImagePath);
 
+  const contactEmail = getSeoContactEmail();
+
   const organization: JsonLdGraph = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: siteName,
     url: organizationUrl,
     logo: logoUrl,
-    email: seoContactEmail,
+    ...(contactEmail ? { email: contactEmail } : {}),
   };
 
   const service: JsonLdGraph = {

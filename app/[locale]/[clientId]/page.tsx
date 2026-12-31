@@ -52,6 +52,7 @@ export default async function ClientShowcase({
     namespace: `ClientShowcase.${clientId}`,
   });
   const tc = await getTranslations({ locale, namespace: "Clients" });
+  const tl = await getTranslations({ locale, namespace: "LanguageSwitcher" });
   const bookHref = `/${currentLocale}/book`;
   const dashboardHref = `/${currentLocale}/dashboard`;
 
@@ -84,7 +85,10 @@ export default async function ClientShowcase({
           />
         </Link>
         <div className="flex items-center gap-3">
-          <LanguageSwitcher currentLocale={currentLocale} />
+          <LanguageSwitcher
+            ariaLabel={tl("ariaLabel")}
+            currentLocale={currentLocale}
+          />
           <Link
             className="hidden rounded-full px-4 py-2 text-sm font-bold text-slate-700 ring-1 ring-slate-200 hover:bg-white sm:inline-flex"
             href={dashboardHref}
