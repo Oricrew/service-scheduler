@@ -3,11 +3,11 @@
 import { useActionState, useState } from "react";
 import { useTranslations } from "next-intl";
 
+import { submitB2bDemoRequest } from "@/app/[locale]/demo-request/actions";
 import {
   initialState,
-  submitB2bDemoRequest,
   type B2bDemoFormState,
-} from "@/app/[locale]/demo-request/actions";
+} from "@/app/[locale]/demo-request/state";
 import { IconArrowRight } from "@/components/landing/landing-icons";
 import { demoVerticalIds } from "@/lib/landing/verticals";
 
