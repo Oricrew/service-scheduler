@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 
-import { getSeoContactEmail, seoOgImagePath } from "@/lib/seo/site";
+import { oricrewBrandMarkPath } from "@/lib/landing/constants";
+import { getSeoContactEmail } from "@/lib/seo/site";
 import { absoluteUrl, getSiteUrl } from "@/lib/seo/urls";
 
 type JsonLdGraph = Record<string, unknown>;
@@ -22,7 +23,7 @@ export async function getHomeJsonLd(locale: string) {
   const t = await getTranslations({ locale, namespace: "Seo" });
   const siteName = t("siteName");
   const organizationUrl = getSiteUrl().origin;
-  const logoUrl = absoluteUrl(seoOgImagePath);
+  const logoUrl = absoluteUrl(oricrewBrandMarkPath);
 
   const contactEmail = getSeoContactEmail();
 

@@ -1,7 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 
-import { oricrewBrandMarkPath } from "@/lib/landing/constants";
+import { oricrewBrandMarkSvgPath } from "@/lib/landing/constants";
 
 type BrandLogoProps = {
   wordmark: string;
@@ -22,12 +21,14 @@ export function BrandLogo({
 }: BrandLogoProps) {
   return (
     <Link aria-label={logoAlt} className={className} href={href}>
-      <Image
+      {/* SVG mark: avoid next/image SVG loader config for a small inline logo */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
         alt=""
         aria-hidden
         className={markClassName}
         height={38}
-        src={oricrewBrandMarkPath}
+        src={oricrewBrandMarkSvgPath}
         width={38}
       />
       <span className={wordmarkClassName}>{wordmark}</span>
