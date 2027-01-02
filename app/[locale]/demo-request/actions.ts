@@ -6,15 +6,9 @@ import { sendB2bDemoRequestEmail } from "@/lib/email/send-b2b-demo-email";
 import { resolveB2bDemoFormLocale } from "@/lib/landing/resolve-form-locale";
 import { isDemoVerticalId } from "@/lib/landing/verticals";
 
+import type { B2bDemoFormState } from "./state";
+
 const contactPattern = /^(?:[^\s@]+@[^\s@]+\.[^\s@]+|[+()\d\s.-]{6,})$/;
-
-export type B2bDemoFormState = {
-  status: "idle" | "success" | "error";
-  delivery?: "sent" | "skipped";
-  errorKey?: "missing" | "invalidContact" | "invalidVertical" | "delivery";
-};
-
-export const initialState: B2bDemoFormState = { status: "idle" };
 
 function getTrimmedField(formData: FormData, field: string) {
   const value = formData.get(field);
