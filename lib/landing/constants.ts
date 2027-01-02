@@ -10,6 +10,8 @@ export const refrigoDemoPath = "/refrigo";
 
 export const oricrewBrandMarkPath = "/brand/oricrew-mark.png";
 
+export const oricrewBrandMarkSvgPath = "/brand/oricrew-mark.svg";
+
 export const landingFeatureIds = [
   "quoting",
   "booking",

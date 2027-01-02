@@ -44,7 +44,7 @@ export default async function OpenGraphImage() {
         height={72}
         src={markSrc}
         style={{ objectFit: "contain" }}
-        width={178}
+        width={72}
       />
       <div
         style={{
