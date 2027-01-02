@@ -16,7 +16,8 @@ vi.mock("next-intl/server", () => ({
     getTranslations(...args),
 }));
 
-import { initialState, submitB2bDemoRequest } from "../actions";
+import { submitB2bDemoRequest } from "../actions";
+import { initialState } from "../state";
 
 function buildFormData(fields: Record<string, string>) {
   const formData = new FormData();
